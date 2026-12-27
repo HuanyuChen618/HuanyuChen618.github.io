@@ -1,0 +1,46 @@
+*{box-sizing:border-box}html{scroll-padding-top:20px}
+:root{--ink:#152e37;--deep:#0d3f48;--muted:#526870;--teal:#006c61;--line:#ccd7d5;--soft:#eef3ee;--rust:#b24628}
+body{background:#f7f8f4;color:var(--ink);margin:0;font:16px/1.55 system-ui,Segoe UI,sans-serif}
+.mast,main,footer{max-width:1176px;margin:auto;padding:0 32px}
+.mast,nav,.row,.links{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.mast{padding-block:20px;border-bottom:1px solid var(--line);justify-content:space-between}
+.mast a,nav a,.links a{text-decoration:none}
+.brand{font-size:24px;color:var(--ink);font-weight:730;letter-spacing:-1px;display:flex;align-items:center;gap:10px}
+nav a{color:var(--muted);font-size:14px;font-weight:550}
+a{color:var(--teal);text-underline-offset:4px}a:hover,nav a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.12;font-weight:500;font-family:Georgia,serif;letter-spacing:-.025em}
+h1{font-size:clamp(38px,5.1vw,66px);margin:.22em 0 .27em}
+h2{font-size:clamp(29px,3vw,38px);margin:0 0 14px}h3{font-size:27px;margin:6px 0 10px}
+p{margin:8px 0 15px}
+small,.tag{font:600 12px/1.55 Consolas,monospace;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
+.hero{padding:44px 0 26px}.hero p{max-width:760px;font-size:18px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{min-width:0;background:white;border:1px solid var(--line);border-radius:12px;padding:21px;display:flex;flex-direction:column}
+.card p{font-size:15px;color:var(--muted);flex:1}.card .chart{padding:10px 0 4px;margin:0}.chart svg{display:block;width:100%;height:auto}
+.links{gap:13px;font-weight:600;font-size:14px;margin-top:6px}
+.primary,a.primary{display:inline-block;background:var(--deep);color:white;border-radius:6px;padding:9px 14px;font-weight:600;font-size:14px;text-decoration:none}
+.primary:hover{background:var(--teal)}
+.follow{background:#e5f0e9;margin-top:16px;border-radius:12px;display:flex;align-items:center;gap:26px;padding:23px 26px}
+.follow p{margin:4px 0 0;font-size:15px}.follow strong{font-size:17px}
+.follow .links{margin:0 0 0 auto;flex-wrap:nowrap;white-space:nowrap}
+section{padding:29px 0 5px;margin-top:30px;border-top:1px solid var(--line)}
+.tiny{font-size:14px;color:var(--muted)}
+pre,code{font-family:Consolas,monospace}code{font-size:.92em;overflow-wrap:anywhere;background:#e6eeec;padding:.13em .25em;border-radius:3px}
+pre{padding:18px 24px;background:#142f39;color:white;overflow:auto;border-radius:9px;line-height:1.7;font-size:15px}
+pre code{background:none;padding:0;overflow-wrap:normal}
+footer{margin-top:46px;padding-bottom:44px;font-size:14px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;padding-top:34px}
+aside{font-size:14px;align-self:start}aside strong{display:block;margin:16px 0 4px}aside a{display:block;padding:5px 9px;text-decoration:none;color:var(--muted)}
+aside [aria-current]{background:#dfeee5;border-radius:5px;color:var(--teal);font-weight:630}
+.doc{max-width:810px;overflow-wrap:anywhere;min-width:0}
+.doc h1{font-size:clamp(34px,4vw,49px);margin-bottom:20px}
+.doc h2{font-size:29px;margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
+.doc h3{font-size:23px;margin-top:24px}
+.doc li{margin-bottom:9px}.scroller{overflow:auto;margin-bottom:18px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:white;font-variant-numeric:tabular-nums}
+th,td{border-top:1px solid var(--line);text-align:left;vertical-align:top;padding:10px 12px;min-width:80px;overflow-wrap:normal}
+th{background:#e8efec}.doc img{max-width:100%}
+details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-weight:600;color:var(--teal)}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.card .chart{max-width:380px}.follow{align-items:flex-start;flex-direction:column;gap:9px}.follow .links{margin-left:0}.layout{grid-template-columns:1fr;gap:24px}aside{order:2;columns:2;border-top:1px solid var(--line)}}
+@media(max-width:640px){.mast,main,footer{padding-inline:18px}.hero{padding:26px 0 15px}.mast,nav{gap:11px}.mast nav{width:100%;justify-content:space-between}.mast nav a{font-size:13px}.hero p{font-size:16px}.card,.follow{padding:17px}.doc pre{font-size:13px;padding:14px}aside{columns:1}.doc ul,.doc ol{padding-left:22px}.layout{padding-top:16px}.card .links{gap:12px}}

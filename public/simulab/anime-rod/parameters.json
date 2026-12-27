@@ -1,0 +1,71 @@
+{
+  "doi": "10.1145/3731208",
+  "experiments": "ANIME-Rod 2025 · SimuLab",
+  "python": "3.11.4",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "simulab-mechanics": "0.1.0"
+  },
+  "figure5": {
+    "E_Pa": 30000.0,
+    "plot_comparison_E_Pa_inferred": 30000.0,
+    "nu": 0.4,
+    "length_m": 1.0,
+    "radius_m": 0.5,
+    "rod_intervals": [
+      25,
+      49,
+      99,
+      199
+    ],
+    "solid_radial_layers": [
+      8,
+      16,
+      32,
+      48
+    ],
+    "octant_layers": [
+      3,
+      5,
+      8
+    ]
+  },
+  "figure25": {
+    "E_Pa": 10000000.0,
+    "nu": 0.25,
+    "semi_axes_m": [
+      0.01,
+      0.005
+    ],
+    "bend_half_depth": [
+      6,
+      12,
+      24
+    ],
+    "quadrature": "10 radial by 40 angular, checked at 16 by 64"
+  },
+  "readings_sha256": "817416a2f2c9f1fa88915a217a082b5ed6a21c6f2825e708f994843219594eec",
+  "counts": {
+    "force": 68,
+    "profiles": 660,
+    "refinement": 32,
+    "energies": 808,
+    "bending": 72,
+    "hex": 12,
+    "paper": 64
+  },
+  "max_plot_difference_pixels": 3.988831812452283,
+  "sha256": {
+    "force.csv": "78cc5325ec1c1927d81529fb1e696c60945a8fe2a1a07cacd27cf5f51aaaf23f",
+    "profiles.csv": "cc96ab517f5fbd60f3937a32ed220f15f4de6088e1e51d50171d4579f0cf5e25",
+    "refinement.csv": "97c30adec69118d6e358c4422c2f10956da3e06f4662c6b231bb2833b69ece93",
+    "energies.csv": "6f03a3867d1aa5b2cd1fa7de585e9e84323acc93fbaf55ea886a97bed38c5f79",
+    "bending.csv": "b486b58255de0664ef6a97190ec2cfa78356582741aa160e3cbde8ae23566708",
+    "hex.csv": "c8462962167aaf301506f8dab4d14679e1bb7131e6f4caf25979db2e58365a5f",
+    "paper.csv": "5a516f37820e45291aa43bc34d65fc10baf0f616d8b037847b6a7bb08edf91bf",
+    "figure5.svg": "ecc17ba08bd2a9683d1d6310b412a1820135f52274019cd990d8337419eba8df",
+    "figure25.svg": "b92ad03acea518030df70564fccea9979d3738d196840374043d3b669d9bb23b",
+    "report.html": "5d24e6fc9b461372344ce1ff2d6663ed8fcbfa9e0bb28117cd2fc6d0c565f18e"
+  }
+}

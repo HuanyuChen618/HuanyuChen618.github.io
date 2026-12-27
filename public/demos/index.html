@@ -37,7 +37,7 @@
 </div>
 <div class="read"><div><strong>How to read this</strong><p id="interpret"></p></div><div><strong>Reproduce locally</strong><p id="scope"></p><code id="command"></code></div></div>
 </div>
-<footer><a id="paper" target="_blank" rel="noopener">Paper &amp; supplementary material ↗</a><a id="source">Download source &amp; tests ↓</a><span>Local computation · SimuLab</span></footer>
+<footer><a id="paper" target="_blank" rel="noopener">Paper &amp; supplementary material ↗</a><a id="source">Sample &amp; tests ↓</a><a href="/simulab/" id="studies">Paper experiments</a><a href="https://github.com/HuanyuChen618/SimuLab">SimuLab on GitHub ↗</a></footer>
 </main>
 <script>
 'use strict';
@@ -6670,6 +6670,9 @@ function openLab(key,input={}){
  for(const [node,k] of Object.entries({name:'title',kicker:'venue',question:'question',note:'note',interpret:'read',scope:'scope'}))$(node).textContent=app[k];
  $('paper').hidden=!app.link;
  if(app.link)$('paper').href=app.link;
+ const study=({'diffiso':'diffiso','anime-rod':'anime-rod','volumetric-shells':'vc-shell'})[id];
+ $('studies').href=study?'/simulab/'+study+'/':'/simulab/';
+ $('studies').textContent=study?'Reproduce this paper':'Paper experiments';
  $('source').hidden=!app.archive;
  if(app.archive){
   app.url=app.archive;
