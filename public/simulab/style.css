@@ -14,9 +14,9 @@ h2{font-size:clamp(29px,3vw,38px);margin:0 0 14px}h3{font-size:27px;margin:6px 0
 p{margin:8px 0 15px}
 small,.tag{font:600 12px/1.55 Consolas,monospace;letter-spacing:.08em;color:var(--teal);text-transform:uppercase}
 .hero{padding:44px 0 26px}.hero p{max-width:760px;font-size:18px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{min-width:0;background:white;border:1px solid var(--line);border-radius:12px;padding:21px;display:flex;flex-direction:column}
-.card p{font-size:15px;color:var(--muted);flex:1}.card .chart{padding:10px 0 4px;margin:0}.chart svg{display:block;width:100%;height:auto}
+.card p{font-size:15px;color:var(--muted);flex:1}.card .chart{width:100%;max-width:355px;padding:10px 0 4px;margin:0 auto}.chart svg{display:block;width:100%;height:auto}
 .links{gap:13px;font-weight:600;font-size:14px;margin-top:6px}
 .primary,a.primary{display:inline-block;background:var(--deep);color:white;border-radius:6px;padding:9px 14px;font-weight:600;font-size:14px;text-decoration:none}
 .primary:hover{background:var(--teal)}
@@ -42,5 +42,6 @@ th,td{border-top:1px solid var(--line);text-align:left;vertical-align:top;paddin
 th{background:#e8efec}.doc img{max-width:100%}
 details{border-bottom:1px solid var(--line);padding:8px 0}
 summary{cursor:pointer;font-weight:600;color:var(--teal)}
-@media(max-width:920px){.grid{grid-template-columns:1fr}.card .chart{max-width:380px}.follow{align-items:flex-start;flex-direction:column;gap:9px}.follow .links{margin-left:0}.layout{grid-template-columns:1fr;gap:24px}aside{order:2;columns:2;border-top:1px solid var(--line)}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+@media(max-width:920px){.card .chart{max-width:380px}.follow{align-items:flex-start;flex-direction:column;gap:9px}.follow .links{margin-left:0}.layout{grid-template-columns:1fr;gap:24px}aside{order:2;columns:2;border-top:1px solid var(--line)}}
 @media(max-width:640px){.mast,main,footer{padding-inline:18px}.hero{padding:26px 0 15px}.mast,nav{gap:11px}.mast nav{width:100%;justify-content:space-between}.mast nav a{font-size:13px}.hero p{font-size:16px}.card,.follow{padding:17px}.doc pre{font-size:13px;padding:14px}aside{columns:1}.doc ul,.doc ol{padding-left:22px}.layout{padding-top:16px}.card .links{gap:12px}}
