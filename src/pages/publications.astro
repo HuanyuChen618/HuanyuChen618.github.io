@@ -22,6 +22,7 @@ const pubs = [
     links: [
       ['Project page', 'https://viterbi-web.usc.edu/~jbarbic/gshells/'],
       ['Code', 'https://github.com/HuanyuChen618/SimuLab/tree/main/papers/siggraph_asia2026'],
+      ['Open in Colab', 'https://colab.research.google.com/github/HuanyuChen618/SimuLab/blob/main/notebooks/vc-shell.ipynb'],
       ['Live demo', '/demos/#volumetric-shells'],
       ['Reproduce', '/simulab/vc-shell/'],
       ['Paper', 'https://viterbi-web.usc.edu/~jbarbic/gshells/ChenHeBarbic-SIGGRAPH-Asia-2026.pdf'],
@@ -39,6 +40,7 @@ const pubs = [
     links: [
       ['Project page', 'https://viterbi-web.usc.edu/~jbarbic/materialFiltering/'],
       ['Code', 'https://github.com/HuanyuChen618/SimuLab/tree/main/papers/sca2026'],
+      ['Open in Colab', 'https://colab.research.google.com/github/HuanyuChen618/SimuLab/blob/main/notebooks/diffiso.ipynb'],
       ['Live demo', '/demos/#diffiso'],
       ['Reproduce', '/simulab/diffiso/'],
       ['Paper', 'https://viterbi-web.usc.edu/~jbarbic/materialFiltering/ChenBarbicSCA2026.pdf'],
@@ -55,6 +57,7 @@ const pubs = [
     links: [
       ['Project page', 'https://viterbi-web.usc.edu/~jbarbic/fcurves/'],
       ['Code', 'https://github.com/HuanyuChen618/SimuLab/tree/main/papers/siggraph2025'],
+      ['Open in Colab', 'https://colab.research.google.com/github/HuanyuChen618/SimuLab/blob/main/notebooks/anime-rod.ipynb'],
       ['Live demo', '/demos/#anime-rod'],
       ['Reproduce', '/simulab/anime-rod/'],
       ['Paper', 'https://viterbi-web.usc.edu/~jbarbic/fcurves/ChenWenBarbic-SIGGRAPH2025.pdf'],
@@ -72,6 +75,7 @@ const pubs = [
       ['Project page', 'https://viterbi-web.usc.edu/~jbarbic/materialFitting/'],
       ['Demo', '/demos/#systematic-poking'],
       ['Code', 'https://github.com/HuanyuChen618/SimuLab/tree/main/papers/siggraph_asia2023'],
+      ['Open in Colab', 'https://colab.research.google.com/github/HuanyuChen618/SimuLab/blob/main/notebooks/systematic-poking.ipynb'],
       ['Paper', 'https://viterbi-web.usc.edu/~jbarbic/materialFitting/ChenZhaoBarbic-SystematicPoking-SIGGRAPHAsia-2023.pdf'],
       ['Video', 'https://viterbi-web.usc.edu/~jbarbic/materialFitting/ChenZhaoBarbic-SystematicPoking-SIGGRAPHAsia-2023.mp4'],
       ['Slides', 'https://docs.google.com/presentation/d/1XfpbqF5CEhe9vI8NmbED-TDb7rL41zHy/edit?usp=sharing'],
@@ -143,6 +147,9 @@ const pubs = [
   .pub-btn { font-size: .8rem; line-height: 1; padding: .38em .75em; border-radius: 999px; text-decoration: none;
              border: 1px solid rgba(127, 127, 127, .45); color: inherit; white-space: nowrap;
              transition: background-color .12s ease, border-color .12s ease; }
+  .pub-btn[href^="https://colab.research.google.com/"] {
+    color: var(--link); border-color: color-mix(in srgb, var(--link) 48%, transparent); font-weight: 600;
+  }
   .pub-btn:hover, .pub-btn:focus-visible { background: rgba(127, 127, 127, .15); border-color: rgba(127, 127, 127, .8); }
 </style>
 
